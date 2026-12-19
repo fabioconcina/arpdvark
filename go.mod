@@ -6,7 +6,7 @@ require (
 	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.1
-	github.com/mark3labs/mcp-go v1.7.0
+	github.com/mark3labs/mcp-go v1.9.0
 	github.com/mdlayher/arp v0.0.0-20260923112748-e9ee4960293e
 	github.com/muesli/termenv v0.16.0
 	golang.org/x/time v0.16.0
